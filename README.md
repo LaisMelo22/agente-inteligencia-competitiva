@@ -2,6 +2,8 @@
 
 Pipeline automatizado em Python que coleta avaliações públicas de aplicativos na Google Play Store, utiliza a API do Google Gemini para classificar sentimentos e extrair os principais motivos de elogio ou reclamação em JSON estruturado, e alimenta um painel executivo no Power BI.
 
+![Dashboard de Inteligência Competitiva](./dashboard.png)
+
 ## O Problema
 Empresas gastam horas lendo e categorizando manualmente comentários de clientes e concorrentes para identificar falhas de produto, entrega ou atendimento. Este projeto conecta IA generativa a um problema real de negócio, transformando texto livre em indicadores prontos para decisão.
 
